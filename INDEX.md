@@ -49,6 +49,7 @@ _Generated automatically by `scripts/build_index.py` on every change. Don't edit
 | `instructions/chatgpt.md` | ChatGPT custom instructions |
 | `instructions/claude.md` | Claude custom instructions |
 | `instructions/universal.md` | Universal instructions (any model) |
+| `reports/weekly-digest.md` | Weekly review digest: pending proposals, files past their review date (auto-built) |
 | `scripts/build_changelog.py` | Maintenance script |
 | `scripts/build_digest.py` | Maintenance script |
 | `scripts/build_export.py` | Maintenance script |
